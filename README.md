@@ -42,6 +42,6 @@ DB_PASSWORD=your_db_password
 DB_NAME=quiz_builder_db
 
 ### Frontend (`/frontend/.env.local`)
-Create a `.env.local` file in the `frontend` directory and add your database configuration:
+Create a `.env.local` file in the `frontend` directory and add:
 ```env
 NEXT_PUBLIC_API_URL=http://localhost:3001
