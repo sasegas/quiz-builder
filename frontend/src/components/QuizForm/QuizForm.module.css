@@ -1,0 +1,59 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.formWrapper {
+  width: 100%;
+}
+
+.questionCard {
+  margin-bottom: 25px;
+  background-color: #f8f9fa;
+  color: #333;
+  padding: 20px;
+  border: 1px solid #131313;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.questionTitle {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.textInput {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #000000;
+  box-sizing: border-box;
+}
+
+.optionLabel {
+  display: block;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.booleanWrapper {
+  display: flex;
+  gap: 15px;
+}
+
+.submitButton {
+  width: 100%;
+  padding: 12px;
+  background-color: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+}

@@ -1,0 +1,25 @@
+.toolbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  padding: 15px;
+  background: #f4f7f6;
+  border-radius: 8px;
+  justify-content: center;
+}
+
+.toolbar button {
+  padding: 10px 15px;
+  background: white;
+  border: 1px solid #0070f3;
+  color: #0070f3;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.toolbar button:hover {
+  background: #0070f3;
+  color: white;
+}

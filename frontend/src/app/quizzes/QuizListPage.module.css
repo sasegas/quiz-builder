@@ -1,0 +1,73 @@
+.container {
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.loading {
+  padding: 20px;
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+}
+
+.createButton {
+  display: inline-block;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  text-align: center;
+  transition: background-color 0.2s ease;
+}
+
+.createButton:hover {
+  background-color: #0056b3;
+}
+
+.quizCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #eee;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background-color: #fff;
+  transition: box-shadow 0.2s ease;
+}
+
+.quizCard:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.quizLink {
+  text-decoration: none;
+  color: inherit;
+  flex-grow: 1;
+}
+
+.quizTitle {
+  margin: 0;
+  color: #333;
+}
+
+.quizMeta {
+  color: gray;
+  font-size: 14px;
+}
+
+.deleteButton {
+  cursor: pointer;
+  color: white;
+  border: none;
+  margin-left: 40px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  background-color: #dc3545;
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
